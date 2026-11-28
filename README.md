@@ -54,7 +54,7 @@ Run molecular dynamics simulations in **LAMMPS** using systems prepared in **AMB
 ## Table of Contents
 - [Open Source](#open-source)
 - [Research scope and evidence](#research-scope-and-evidence)
-- [Citation](#citation)
+- [Citations](#citations)
 - [Platform Compatibility](#platform-compatibility)
 - [What You Need](#what-you-need)
 - [Quick Start](#quick-start)
@@ -104,11 +104,28 @@ Zn(II) 12-6-4 model in TIP3P water. They are compared directly with AmberTools
 - [Governance and support expectations](GOVERNANCE.md)
 - [Release changelog](CHANGELOG.md)
 
-## Citation
+## Citations
 
-If you use this software in your research, please cite it as:
+If you use AMBER2LAMMPS in research, please cite the preprint:
 
-**DOI:** [10.5281/zenodo.24348721](https://doi.org/10.5281/zenodo.24348721)
+> Arun Srikanth Sridhar, **AMBER2LAMMPS: Validated conversion of AMBER-family
+> topologies to LAMMPS**, *ChemRxiv* (2026).
+> [https://doi.org/10.26434/chemrxiv.15012471/v1](https://doi.org/10.26434/chemrxiv.15012471/v1)
+
+```bibtex
+@article{sridhar2026amber2lammps,
+  author  = {Sridhar, Arun Srikanth},
+  title   = {{AMBER2LAMMPS}: Validated conversion of {AMBER}-family topologies to {LAMMPS}},
+  journal = {ChemRxiv},
+  year    = {2026},
+  doi     = {10.26434/chemrxiv.15012471/v1},
+  url     = {https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012471/v1},
+  note    = {Preprint}
+}
+```
+
+The archived software release is available at
+[https://doi.org/10.5281/zenodo.24348721](https://doi.org/10.5281/zenodo.24348721).
 
 ## Platform Compatibility
 
