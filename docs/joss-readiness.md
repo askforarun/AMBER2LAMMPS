@@ -16,16 +16,19 @@ explicit.
 | Release history and changelog | `CHANGELOG.md`; annotated `v1.0.0` and `v1.1.0` releases | Met |
 | Contribution, governance and support expectations | `CONTRIBUTING.md`; `GOVERNANCE.md` | Met |
 | More than six months of public iterative development | Public Git history beginning September 2025 | Met by repository age; editors make the final assessment |
-| Demonstrated research impact/use | `docs/research-use.md` | **Blocked: real use must be documented** |
+| Demonstrated research impact/use | `docs/research-use.md`; Sridhar, *Macromolecules* (2026), DOI [`10.1021/acs.macromol.6c02082`](https://doi.org/10.1021/acs.macromol.6c02082) | Met: the peer-reviewed study reports a GAFF-family/LAMMPS research workflow and cites AMBER2LAMMPS; recover the exact software version or commit before making a version-specific reproducibility claim |
 | Feature-complete claimed scope | Support matrix | Validated for the specific systems listed; larger folded proteins and protein/ligand or protein/carbohydrate mixtures remain planned and must not be claimed |
-| JOSS manuscript and bibliography | `paper/paper.md`, `paper/paper.bib` | **Missing** |
-| Accurate citation metadata | `CITATION.cff` | Version/date corrected; add an ORCID only after the author supplies and verifies it |
-| AI usage disclosure | `AI_USAGE.md` | Draft present; authors must confirm completeness before submission |
+| JOSS manuscript and bibliography | `paper/paper.md`, `paper/paper.bib` | Draft restored and updated with peer-reviewed research-use evidence; final author review required |
+| Accurate citation metadata | `CITATION.cff` | Version, release date, DOI and verified author ORCID recorded |
+| AI usage disclosure | `AI_USAGE.md`; `paper/paper.md` | Tools, model labels, assistance scope and human verification recorded; keep current through review |
 | Independent-user installation test | Research-use record | **Missing** |
 
 ## Submission gate
 
-Do not submit until the research-use, manuscript, citation metadata and
-independent-user rows are resolved. Additional protein/solvent/ion validation
-is required only if the paper claims those systems as supported; alternatively,
-the paper must use the narrower validated scope shown in the support matrix.
+Do not submit until the manuscript receives final author review and the
+independent-user row is resolved. The research-use gate now has peer-reviewed
+evidence; recovering the exact AMBER2LAMMPS version or commit used in that study
+would strengthen its reproducibility record. Additional protein/solvent/ion
+validation is required only if the paper claims those systems as supported;
+alternatively, the paper
+must use the narrower validated scope shown in the support matrix.

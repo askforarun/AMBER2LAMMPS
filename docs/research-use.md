@@ -18,10 +18,36 @@ Add only information that the authors or users can verify:
 
 ## Documented uses
 
-No research-use claim has yet been added to this repository. Before JOSS
-submission, the maintainers must document at least one real research workflow
-and should obtain an independent-user installation/conversion report. Do not
-replace this statement with an aspirational example.
+### Crosslink-density effects in dry PVA--glutaraldehyde networks
+
+- **Study:** Arun Srikanth Sridhar, "Crosslink-Density Effects in
+  Hydroxyl-Rich Networks: A Controlled-Topology Study of Dry Poly(vinyl
+  alcohol)--Glutaraldehyde," *Macromolecules* (2026),
+  <https://doi.org/10.1021/acs.macromol.6c02082>.
+- **Group/institution:** School of Energy, Geoscience, Infrastructure and
+  Society, Heriot-Watt University.
+- **Research system:** dry, idealized poly(vinyl alcohol)--glutaraldehyde
+  networks with prescribed tetrafunctional topology and inter-junction strand
+  lengths of 17, 21 and 25.
+- **Research task:** atomistic LAMMPS simulations were used to study how
+  crosslink density affects hydrogen bonding, molecular structure, dynamics
+  and high-rate apparent tensile response.
+- **Force-field workflow:** the published study reports GAFF-family
+  parameterization and cites AMBER2LAMMPS as the AMBER-topology-to-LAMMPS
+  conversion software.
+- **Public evidence:** the peer-reviewed article is open access under CC BY
+  4.0 and cites the AMBER2LAMMPS ChemRxiv preprint in its reference list.
+- **AMBER2LAMMPS version or commit:** not stated in the article. This must be
+  recovered from the archived research inputs, scripts or provenance record
+  before a version-specific reproducibility claim is made.
+- **Project-specific validation:** not described here because the exact
+  conversion record and validation commands have not yet been recovered. The
+  repository's general `sander` fixtures validate the converter's supported
+  mappings, but they are not a substitute for this study's provenance.
+
+This publication establishes realized research use by the developer. An
+independent-user installation or conversion report remains desirable evidence
+of usability beyond the author and should be added when available.
 
 ## Template
 

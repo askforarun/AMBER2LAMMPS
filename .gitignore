@@ -31,3 +31,6 @@ __pycache__/
 build/
 dist/
 .venv/
+
+# JOSS draft artifact (built by GitHub Actions)
+paper/paper.pdf

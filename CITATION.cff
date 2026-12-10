@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 authors:
 - family-names: "Sridhar"
   given-names: "Arun"
+  orcid: "https://orcid.org/0000-0002-1984-3513"
 title: "AMBER2LAMMPS: Validated conversion of AMBER-family topologies to LAMMPS"
 version: 1.2.0
 doi: 10.5281/zenodo.24348721
