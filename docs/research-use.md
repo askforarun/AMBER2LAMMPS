@@ -46,8 +46,31 @@ Add only information that the authors or users can verify:
   mappings, but they are not a substitute for this study's provenance.
 
 This publication establishes realized research use by the developer. An
-independent-user installation or conversion report remains desirable evidence
-of usability beyond the author and should be added when available.
+independent research-use report is documented below.
+
+### PolyMOF workflow
+
+- **Independent user:** Andrew Schultz (`ajschult`).
+- **Public report:** AMBER2LAMMPS pull request 3,
+  <https://github.com/askforarun/AMBER2LAMMPS/pull/3> (comment dated
+  21 November 2026).
+- **Environment and installation:** Linux workstation and compute cluster;
+  initially installed with `pip` in a virtual environment and later used from
+  a GitHub checkout while developing modifications.
+- **Research system and conversion:** a multi-template PolyMOF workflow. The
+  representative command includes `FE.prmtop`, `IM.prmtop` and ten
+  tautomer-specific decamer topology templates, with explicit copy counts,
+  charge targets and LAMMPS type labels. The report states that the same
+  conversion was subsequently invoked through the Python API.
+- **LAMMPS execution:** the generated system was run with LAMMPS through Slurm;
+  a representative `srun` command is included in the public report.
+- **Public project evidence:** the Shi Research Group PolyMOF repository,
+  <https://github.com/Shi-Research-Group/PolyMOF>, calls AMBER2LAMMPS from
+  `polymof/polymof_setup.py`.
+- **Publication status:** the user reported that the associated manuscript was
+  still in preparation. This record therefore demonstrates independent
+  installation, conversion, LAMMPS execution and research-workflow use, but
+  does not claim a published PolyMOF study.
 
 ## Template
 

@@ -21,13 +21,14 @@ explicit.
 | JOSS manuscript and bibliography | `paper/paper.md`, `paper/paper.bib` | Draft restored and updated with peer-reviewed research-use evidence; final author review required |
 | Accurate citation metadata | `CITATION.cff` | Version, release date, DOI and verified author ORCID recorded |
 | AI usage disclosure | `AI_USAGE.md`; `paper/paper.md` | Tools, model labels, assistance scope and human verification recorded; keep current through review |
-| Independent-user installation test | Research-use record | **Missing** |
+| Independent-user installation and research workflow | `docs/research-use.md`; [PR #3](https://github.com/askforarun/AMBER2LAMMPS/pull/3); [PolyMOF](https://github.com/Shi-Research-Group/PolyMOF) | Met: Andrew Schultz reports initial `pip` installation, use on a Linux workstation and compute cluster, CLI and Python conversions, and LAMMPS execution in a public PolyMOF workflow |
 
 ## Submission gate
 
-Do not submit until the manuscript receives final author review and the
-independent-user row is resolved. The research-use gate now has peer-reviewed
-evidence; recovering the exact AMBER2LAMMPS version or commit used in that study
+Do not submit until the manuscript receives final author review. The
+research-use gate has peer-reviewed evidence, and the independent-user gate is
+supported by the public PolyMOF report and workflow. Recovering the exact
+AMBER2LAMMPS version or commit used in the published PVA--glutaraldehyde study
 would strengthen its reproducibility record. Additional protein/solvent/ion
 validation is required only if the paper claims those systems as supported;
 alternatively, the paper

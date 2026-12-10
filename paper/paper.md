@@ -140,8 +140,16 @@ dynamics, and high-rate apparent tensile response, and cites AMBER2LAMMPS as
 the AMBER-to-LAMMPS conversion software. This establishes realized research use
 by the developer rather than anticipated impact. The repository records the use
 case and clearly marks the exact software version and project-specific
-validation record as provenance still to be recovered; an independent-user
-installation report is also being sought as additional evidence of usability.
+validation record as provenance still to be recovered. Independent usability
+is demonstrated by a separate PolyMOF research workflow. In a
+[public report](https://github.com/askforarun/AMBER2LAMMPS/pull/3), Schultz
+describes an initial `pip` installation, subsequent CLI and Python use on a
+Linux workstation and compute cluster, and LAMMPS execution through Slurm. The
+conversion call is available in the
+[Shi Research Group PolyMOF repository](https://github.com/Shi-Research-Group/PolyMOF/blob/main/polymof/polymof_setup.py#L232),
+while the associated manuscript was reported as still in preparation. This
+evidence is therefore presented as independent research-workflow use, not as a
+published PolyMOF result.
 
 # AI usage disclosure
 
