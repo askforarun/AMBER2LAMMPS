@@ -5,6 +5,14 @@ All notable changes to AMBER2LAMMPS are documented here. The project follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Apply an explicitly requested per-template charge target even when the
+  topology residual is below `1e-6 e`, preventing that residual from growing
+  with large molecule copy counts. Credit to
+  [Ram Chandra Giri](https://github.com/rcgiri-physics) for the report and
+  minimal reproduction.
+
 ## [1.2.0] - 2026-11-18
 
 ### Added

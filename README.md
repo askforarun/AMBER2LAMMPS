@@ -2,7 +2,7 @@
   <h1>🚀 WHAT'S NEW IN AMBER2LAMMPS</h1>
   <h3>Convert once. Prove exactly what happened. Share only the context an AI needs.</h3>
   <p><strong>✨ Orthogonal <code>CRYST1</code> box support · 🏷️ Optional LAMMPS type labels · 🧪 AMBER <code>sander</code> energy-and-force validation ✨</strong></p>
-  <p><strong>🧾 NEW provenance-first automation · 🤖 Token-efficient MCP summaries · 🛡️ 65 automated tests · ⚡ Cached scientific CI</strong></p>
+  <p><strong>🧾 NEW provenance-first automation · 🤖 Token-efficient MCP summaries · 🛡️ 67 automated tests · ⚡ Cached scientific CI</strong></p>
 </div>
 
 ---
@@ -74,6 +74,7 @@ Run molecular dynamics simulations in **LAMMPS** using systems prepared in **AMB
   - [Multiple Copies and Mixed Molecular System Workflow](#multiple-copies-and-mixed-molecular-system-workflow)
 - [Validation with sander and InterMol](#validation-with-sander-and-intermol)
 - [Contributing](#contributing)
+- [Contributors](#contributors)
 - [Acknowledgements](#acknowledgements)
 
 ## Open Source
@@ -751,8 +752,8 @@ convert replicated boxes. The measured `-0.002996 e` residual corresponds to
 approximately `-2.996 e` for 1,000 unchanged copies, while supplying zero as the
 required charge target removes the residual. Charge preservation remains the
 appropriate policy for converter-to-converter energy validation. AMBER2LAMMPS
-requires a per-template target and applies a uniform correction when it differs
-from the topology charge by more than `1e-6 e`; it warns above `0.01 e` per
+requires a per-template target and applies it before replication, including for
+residuals below `1e-6 e`; it warns when the correction exceeds `0.01 e` per
 molecule. The decision is recorded automatically by MCP and by the CLI when
 `--provenance` is enabled.
 
@@ -780,6 +781,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and the
 scientific evidence required for force-field or interaction changes. Project
 decisions, releases and support expectations are documented in
 [GOVERNANCE.md](GOVERNANCE.md).
+
+## Contributors
+
+- [Andrew Schultz](https://github.com/ajschult) — contributed the original
+  `CRYST1` cell and LAMMPS type-label implementations in
+  [PR #3](https://github.com/askforarun/AMBER2LAMMPS/pull/3).
+- [Ram Chandra Giri](https://github.com/rcgiri-physics) — reported and provided
+  a minimal reproduction for the high-copy-count charge-normalization edge
+  case.
 
 ## Acknowledgements
 

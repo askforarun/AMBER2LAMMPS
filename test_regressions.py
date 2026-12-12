@@ -4,6 +4,7 @@ import contextlib
 import copy
 import io
 import json
+import math
 import os
 import shutil
 import tempfile
@@ -835,6 +836,33 @@ class ChargeWarningTests(ConversionTestCase):
         output = self.convert(charges=(0,))
         self.assertNotIn("Warning", output)
         self.assertAlmostEqual(sum(self.atom_charges()), 0.0, places=6)
+
+    def test_sub_tolerance_residual_is_removed_before_replication(self):
+        parm = types.SimpleNamespace(atoms=[
+            types.SimpleNamespace(charge=0.25),
+            types.SimpleNamespace(charge=-0.2499995),
+        ])
+
+        charges = a2l.build_charges(
+            [parm], [1000], [0.0], ["synthetic.prmtop"], False
+        )
+
+        self.assertEqual(len(charges), 2000)
+        self.assertLessEqual(abs(math.fsum(charges)), 1e-15)
+        self.assertLessEqual(abs(math.fsum(charges[:2])), 1e-15)
+
+    def test_sub_tolerance_residual_honours_nonzero_target(self):
+        parm = types.SimpleNamespace(atoms=[
+            types.SimpleNamespace(charge=0.5),
+            types.SimpleNamespace(charge=0.5000005),
+        ])
+
+        charges = a2l.build_charges(
+            [parm], [1000], [1.0], ["synthetic.prmtop"], False
+        )
+
+        self.assertAlmostEqual(math.fsum(charges), 1000.0, places=12)
+        self.assertAlmostEqual(math.fsum(charges[:2]), 1.0, places=15)
 
 
 if __name__ == "__main__":

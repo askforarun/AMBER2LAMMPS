@@ -19,6 +19,7 @@ Arguments:
 """
 
 import argparse
+import math
 import os
 import sys
 from dataclasses import dataclass
@@ -690,14 +691,14 @@ def build_charges(all_parms, molecule_counts, charges_target, topologies, verbos
         raise ValueError(f"Number of charges provided ({len(charges_target)}) must match number of topologies ({len(topologies)})")
 
     charges = []
-    charge_tol = 1e-6
-
     for topo_idx, (parm, count, target_charge_per_mol) in enumerate(zip(all_parms, molecule_counts, charges_target)):
         topo_charges = np.array([atom.charge for atom in parm.atoms], dtype=float)
-        actual_charge_per_mol = float(np.sum(topo_charges))
+        actual_charge_per_mol = math.fsum(topo_charges)
         diff = target_charge_per_mol - actual_charge_per_mol
 
-        if abs(diff) > charge_tol:
+        # A requested target is exact policy, not a tolerance check. Even a tiny
+        # uncorrected residual can become material when the template is copied.
+        if diff != 0.0:
             shift = diff / len(topo_charges)
             topo_charges = topo_charges + shift
             if abs(diff) > CHARGE_WARNING_THRESHOLD:
@@ -718,8 +719,8 @@ def build_charges(all_parms, molecule_counts, charges_target, topologies, verbos
         for _ in range(count):
             charges.extend(topo_charges.tolist())
 
-    net_charge = float(np.sum(charges))
-    target_total_charge = float(np.sum([c * q for c, q in zip(molecule_counts, charges_target)]))
+    net_charge = math.fsum(charges)
+    target_total_charge = math.fsum(c * q for c, q in zip(molecule_counts, charges_target))
     if abs(net_charge - target_total_charge) > 1e-4:
         raise ValueError(f"Total charge mismatch after adjustment: got {net_charge:.6f}, expected {target_total_charge:.6f}")
     if verbose:
