@@ -5,6 +5,8 @@ All notable changes to AMBER2LAMMPS are documented here. The project follows
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-12
+
 ### Fixed
 
 - Apply an explicitly requested per-template charge target even when the
@@ -100,7 +102,8 @@ All notable changes to AMBER2LAMMPS are documented here. The project follows
   conversion to LAMMPS data and parameter files.
 - Initial regression tests and packaging metadata.
 
-[Unreleased]: https://github.com/askforarun/AMBER2LAMMPS/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/askforarun/AMBER2LAMMPS/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/askforarun/AMBER2LAMMPS/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/askforarun/AMBER2LAMMPS/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/askforarun/AMBER2LAMMPS/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/askforarun/AMBER2LAMMPS/releases/tag/v1.0.0

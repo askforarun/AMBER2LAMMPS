@@ -5,9 +5,9 @@ authors:
   given-names: "Arun"
   orcid: "https://orcid.org/0000-0002-1984-3513"
 title: "AMBER2LAMMPS: Validated conversion of AMBER-family topologies to LAMMPS"
-version: 1.2.0
-doi: 10.5281/zenodo.24348721
-date-released: 2026-11-18
+version: 1.2.1
+doi: 10.5281/zenodo.18114885
+date-released: 2026-12-12
 url: "https://github.com/askforarun/AMBER2LAMMPS"
 abstract: "A validation-first framework for translating fully parameterized AMBER-family systems to LAMMPS. It combines energy-and-force validation against AMBER sander, machine-readable provenance, fail-closed scientific checks, and a bounded MCP interface that returns compact decision-relevant summaries while retaining large molecular artifacts on disk."
 license: MIT
@@ -30,5 +30,5 @@ references:
   - family-names: "Sridhar"
     given-names: "Arun"
   year: 2026
-  doi: 10.5281/zenodo.24348721
+  doi: 10.5281/zenodo.18114885
   url: "https://github.com/askforarun/AMBER2LAMMPS"

@@ -1,6 +1,6 @@
 # AMBER2LAMMPS Beamer tutorial
 
-This folder contains a presentation-style tutorial for AMBER2LAMMPS 1.2.0.
+This folder contains a presentation-style tutorial for AMBER2LAMMPS 1.2.1.
 It covers installation, single- and multiple-template conversion, charge
 targets, AMBER 1-4 scaling, LAMMPS input construction, the Python API,
 provenance, the bounded MCP workflow, validation evidence, and supported

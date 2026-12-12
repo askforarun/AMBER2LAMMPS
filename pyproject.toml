@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "amber-to-lammps"
-version = "1.2.0"
+version = "1.2.1"
 description = "Convert AMBER topology and PDB files to LAMMPS data and parameter files"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -40,7 +40,7 @@ mcp = [
 Homepage = "https://github.com/askforarun/AMBER2LAMMPS"
 Repository = "https://github.com/askforarun/AMBER2LAMMPS"
 Issues = "https://github.com/askforarun/AMBER2LAMMPS/issues"
-DOI = "https://doi.org/10.5281/zenodo.24348721"
+DOI = "https://doi.org/10.5281/zenodo.18114885"
 
 [tool.setuptools]
 py-modules = ["amber_to_lammps", "amber_to_lammps_mcp", "amber_to_lammps_provenance"]

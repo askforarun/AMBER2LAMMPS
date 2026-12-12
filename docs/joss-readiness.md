@@ -14,7 +14,7 @@ the JOSS editors and reviewers to assess.
 | Scientific correctness procedures | `validation/amber_family_mix/`; `validation/glycam_glucose/`; `validation/protein_ligand/`; `validation/amber_protein_water_ions/`; `validation/hmr_shake/`; `validation/c4_sander/`; `docs/support-matrix.md` | Met for the specific standalone GLYCAM, GAFF2 + GLYCAM, ff14SB + GAFF2, ff14SB + TIP3P + ions, HMR/SHAKE, and 12-6-4 fixtures documented in the support matrix |
 | Agent-ready claim | `amber_to_lammps_mcp.py`; MCP tests; `docs/agent-readiness.md` | Bounded interface, provenance, compact responses and safety properties implemented; no quantitative token-saving claim is made without a reproducible benchmark |
 | Clearly bounded research scope | `docs/support-matrix.md`; `docs/scientific-design.md` | Met |
-| Release history and changelog | `CHANGELOG.md`; tagged `v1.0.0`, `v1.1.0` and `v1.2.0` releases | Met |
+| Release history and changelog | `CHANGELOG.md`; tagged releases through `v1.2.1` | Met |
 | Contribution, governance and support expectations | `CONTRIBUTING.md`; `GOVERNANCE.md` | Met |
 | More than six months of public iterative development | Public Git history beginning September 2025 | Met by repository age; editors make the final assessment |
 | Demonstrated research impact/use | `docs/research-use.md`; Sridhar, *Macromolecules* (2026), DOI [`10.1021/acs.macromol.6c02082`](https://doi.org/10.1021/acs.macromol.6c02082) | Met: the peer-reviewed study reports a GAFF-family/LAMMPS research workflow and cites AMBER2LAMMPS; recover the exact software version or commit before making a version-specific reproducibility claim |
