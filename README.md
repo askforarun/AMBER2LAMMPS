@@ -790,6 +790,9 @@ decisions, releases and support expectations are documented in
 - [Ram Chandra Giri](https://github.com/rcgiri-physics) — reported and provided
   a minimal reproduction for the high-copy-count charge-normalization edge
   case.
+- [Yifei Ma](https://github.com/El-Impoluto) — independently validated the
+  12-6-4 zinc-finger conversion against OpenMM and identified the
+  component-specific limitation of LAMMPS dispersion-tail corrections.
 
 ## Acknowledgements
 
