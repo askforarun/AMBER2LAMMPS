@@ -341,6 +341,8 @@ amber-to-lammps znf.data znf.parm znf.pdb \
 
 With `--c4-coulomb long`, retain a compatible `kspace_style` command in the LAMMPS input. With `--c4-coulomb cut`, no long-range solver is required. Because the generated parameter file configures `pair_style` itself for 12-6-4 systems, do not add another `pair_style` command after including it.
 
+The committed `sander` validation disables the dispersion-tail correction in both engines. When `pair_modify tail yes` is used, LAMMPS applies the tail correction to the 12-6 sub-style, while the overlaid Lepton `-C4/r^4` term has no corresponding tail correction. Therefore, leave the tail correction disabled when reproducing the reference validation.
+
 ### Understanding Charge Schemes and Normalization
 
 **AMBER Charge Schemes:**
